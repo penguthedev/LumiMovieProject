@@ -1,0 +1,15 @@
+.navbar { position: sticky; top: 0; z-index: 50; display: flex; align-items: center; gap: 1.5rem; padding: .8rem 1.5rem; background: rgba(10, 10, 16, .82); backdrop-filter: blur(14px); border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+.navbar-brand { font-size: 1.4rem; font-weight: 800; text-decoration: none; letter-spacing: -.02em; background: linear-gradient(135deg, var(--accent), var(--accent-2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.navbar-links { display: flex; gap: .25rem; flex: 1; }
+.nav-link { text-decoration: none; color: var(--muted); padding: .4rem .8rem; border-radius: 999px; font-weight: 500; transition: color .15s, background .15s; }
+.nav-link:hover { color: var(--text); }
+.nav-link.active { color: var(--text); background: var(--surface-2); }
+.nav-link .count { margin-left: .4rem; background: var(--accent); color: #fff; font-size: .72rem; padding: .05rem .45rem; border-radius: 999px; }
+.nav-search input { width: 220px; max-width: 100%; padding: .55rem 1rem; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.nav-search input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(124, 108, 255, .25); }
+@media (max-width: 720px) {
+  .navbar { gap: .6rem; padding: .7rem 1rem; }
+  .navbar-links { order: 3; width: 100%; flex: none; overflow-x: auto; }
+  .nav-search { flex: 1; }
+  .nav-search input { width: 100%; }
+}

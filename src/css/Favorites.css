@@ -1,0 +1,3 @@
+.favorites-empty { text-align: center; padding-top: 5rem; }
+.favorites-empty h2 { margin-bottom: .5rem; }
+.favorites-empty p { color: var(--muted); }

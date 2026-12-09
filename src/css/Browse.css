@@ -1,0 +1,12 @@
+.browse h1 { margin-bottom: 1rem; font-size: 1.8rem; }
+.tabs { display: inline-flex; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: 4px; margin-bottom: 1rem; }
+.tabs button { padding: .45rem 1.2rem; border-radius: 999px; color: var(--muted); font-weight: 600; }
+.tabs button.on { background: linear-gradient(135deg, var(--accent), #5b8cff); color: #fff; }
+.chips { display: flex; gap: .5rem; overflow-x: auto; padding: .2rem 0 .8rem; scrollbar-width: thin; }
+.chips button { flex: none; padding: .4rem .9rem; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--muted); font-size: .88rem; transition: all .15s; }
+.chips button:hover { color: var(--text); border-color: var(--accent); }
+.chips button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.filters { display: flex; gap: 1.2rem; flex-wrap: wrap; margin: .4rem 0 1.5rem; }
+.filters label { display: flex; align-items: center; gap: .5rem; color: var(--muted); font-size: .88rem; }
+.filters select { background: var(--surface); color: var(--text); border: 1px solid var(--border); padding: .45rem .7rem; border-radius: 8px; }
+.load-more { text-align: center; margin-top: 2rem; }

@@ -1,0 +1,21 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies & builds
+node_modules
+dist
+dist-ssr
+*.local
+
+# Secrets & local data  (NEVER commit .env)
+.env
+.cache
+.netlify
+
+# Editors / OS
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
